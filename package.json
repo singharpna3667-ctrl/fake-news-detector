@@ -1,0 +1,22 @@
+{
+  "name": "truthlens-fake-news-detector",
+  "version": "1.0.0",
+  "description": "Fake news detection web app with Naive Bayes ML (Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "train": "node ml/train.js",
+    "postinstall": "node ml/train.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["fake-news", "machine-learning", "naive-bayes"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "natural": "^8.0.1"
+  }
+}
