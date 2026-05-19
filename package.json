@@ -10,7 +10,7 @@
     "dev": "node server.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": "20.x"
   },
   "keywords": ["fake-news", "machine-learning", "naive-bayes"],
   "license": "MIT",
